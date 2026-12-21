@@ -10,17 +10,17 @@ A small office network (1 router, 1 switch, 2 PCs, 1 server with DNS and HTTP) w
 5. Check the switch/router with show commands
 
 ## Ticket 1: PC2 can't reach anything
-- First failed test: [fill in]
+- First failed test: [Ping to the gateway]
 - Cause: wrong gateway
 - Fix: set the gateway to 192.168.1.1
 
 ## Ticket 2: Intranet page won't load by name
-- First failed test: [fill in]
+- First failed test: [Ping by name]
 - Cause: missing DNS record
 - Fix: re-add intranet.office.local
 
 ## Ticket 3: PC1 offline after switch change
-- First failed test: [fill in]
+- First failed test: [Link light and show command]
 - Cause: switch port Fa0/2 was shut down
 - Fix: no shutdown on the interface
 
